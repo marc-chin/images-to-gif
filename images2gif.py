@@ -1,6 +1,8 @@
 from PIL import Image
 import os
 
+#test
+
 def images_to_gif_pillow(
     img_dir: str,          # 图片文件夹路径
     output_gif: str,       # 输出GIF路径（如"output.gif"）
